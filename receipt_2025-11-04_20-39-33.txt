@@ -1,0 +1,6 @@
+Grocery Store Receipt
+Date: 2025-11-04 20:39:33.139108
+------------------------------
+------------------------------
+Total: ₹0
+Thank you for shopping with us!
